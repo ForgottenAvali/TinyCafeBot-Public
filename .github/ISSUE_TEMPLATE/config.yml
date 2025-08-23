@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Submit an Suggestion or Bug Report via Tiny Café's Discord
+  - name: Submit a Suggestion or Bug Report via Tiny Café's Discord
     url: https://discord.gg/TinyCafe
     about: Please use the /submit command inside the Discord server to make suggestions or report bugs.
